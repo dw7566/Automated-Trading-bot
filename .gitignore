@@ -1,0 +1,32 @@
+# ===== Secrets — NEVER commit =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== Bot data / logs / outputs =====
+*.log
+*.jsonl
+journal*.json
+trades*.json
+*.csv
+!sample*.csv
+*.png
+!docs/**/*.png
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
